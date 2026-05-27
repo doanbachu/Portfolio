@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nguyen Danh Doan | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="navbar">
+      <a href="#home" class="logo">Doan.dev</a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="menu-btn" id="menuBtn">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-content">
+        <p class="tagline">Frontend Learner • Git Beginner • Web Portfolio</p>
+        <h1>Hello, I am <span>Nguyen Danh Doan</span></h1>
+        <p>
+          I am learning frontend development and Git. This portfolio introduces
+          my skills, practice projects, and contact information.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="my-photo.jpg" alt="Photo of Nguyen Danh Doan" />
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <h2>About Me</h2>
+      <div class="about-card">
+        <p>
+          My name is Nguyen Danh Doan. I am practicing HTML, CSS, JavaScript,
+          Git, and GitHub. I enjoy building simple and clean websites that work
+          well on both desktop and mobile devices.
+        </p>
+        <p>
+          My current goal is to improve my frontend skills, understand Git
+          workflow, and create projects that I can publish online.
+        </p>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <h2>My Projects</h2>
+
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="practice">Practice</button>
+        <button class="filter-btn" data-filter="git">Git</button>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card" data-category="web">
+          <h3>Personal Portfolio</h3>
+          <p>A responsive portfolio website using HTML, CSS, and JavaScript.</p>
+          <button class="detail-btn" data-title="Personal Portfolio" data-detail="This project introduces my profile, skills, projects, and contact information. It uses responsive layout and simple JavaScript interaction.">
+            View Details
+          </button>
+        </article>
+
+        <article class="project-card" data-category="practice">
+          <h3>Landing Page Practice</h3>
+          <p>A clean landing page layout for practicing sections and spacing.</p>
+          <button class="detail-btn" data-title="Landing Page Practice" data-detail="This practice project focuses on layout, colors, buttons, and responsive sections for a beginner-friendly website.">
+            View Details
+          </button>
+        </article>
+
+        <article class="project-card" data-category="git">
+          <h3>Git Basic Assignment</h3>
+          <p>A Git exercise with commits, branches, merge, and conflict fixing.</p>
+          <button class="detail-btn" data-title="Git Basic Assignment" data-detail="This project helped me understand git init, git add, git commit, git branch, git merge, and resolving merge conflicts.">
+            View Details
+          </button>
+        </article>
+
+        <article class="project-card" data-category="web">
+          <h3>Contact Form UI</h3>
+          <p>A simple contact form interface with input fields and button style.</p>
+          <button class="detail-btn" data-title="Contact Form UI" data-detail="This project is a frontend-only contact form UI. It does not use backend, but it practices form layout and validation style.">
+            View Details
+          </button>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <h2>Skills</h2>
+
+      <div class="skills-list">
+        <div class="skill-item">HTML</div>
+        <div class="skill-item">CSS</div>
+        <div class="skill-item">JavaScript</div>
+        <div class="skill-item">Git</div>
+        <div class="skill-item">GitHub</div>
+        <div class="skill-item">Responsive Design</div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2>Contact Me</h2>
+
+      <div class="contact-box">
+        <p>Email: <a href="mailto:quylamlun@gmail.com">quylamlun@gmail.com</a></p>
+        <p>GitHub: <a href="https://github.com/doanbachu" target="_blank">My GitHub</a></p>
+
+        <form class="contact-form">
+          <input type="text" placeholder="Your name" />
+          <input type="email" placeholder="Your email" />
+          <textarea placeholder="Your message"></textarea>
+          <button type="button" class="btn primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="projectModal">
+    <div class="modal-content">
+      <button class="close-btn" id="closeModal">×</button>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDetail"></p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© 2025 Nguyen Danh Doan. Built with HTML, CSS, JavaScript, Git, and GitHub Pages.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
